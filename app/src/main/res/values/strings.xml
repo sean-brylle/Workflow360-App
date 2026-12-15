@@ -1,3 +1,11 @@
 <resources>
     <string name="app_name">WorkFlow360</string>
+
+    <string name="channel_tasks_name">Task updates</string>
+    <string name="channel_tasks_description">New assignments, submissions and approval decisions</string>
+    <string name="channel_deadlines_name">Deadline reminders</string>
+    <string name="channel_deadlines_description">Tasks that are due soon or overdue</string>
+
+    <string name="action_mark_in_progress">Start task</string>
+    <string name="action_snooze">Snooze 1 h</string>
 </resources>
