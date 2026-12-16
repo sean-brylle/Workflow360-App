@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Plain-HTTP traffic is allowed ONLY in debug builds, and only to the hosts in this config. -->
+    <application android:networkSecurityConfig="@xml/network_security_config" />
+</manifest>

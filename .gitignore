@@ -1,15 +1,31 @@
+# Gradle / Android Studio
 *.iml
-.gradle
+.gradle/
 /local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
+/.idea/
 .DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
-local.properties
+/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.hprof
+
+# Secrets and signing: never commit these
+*.jks
+*.keystore
+keystore.properties
+google-services.json
+.env
+.env.*
+
+# Backend
+Backend/node_modules/
+Backend/db.json
+Backend/db.json.bak
+npm-debug.log*
+
+# Office temp files
+Documentation/~$*
+Presentation/~$*
